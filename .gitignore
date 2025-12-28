@@ -21,7 +21,6 @@ wheels/
 *.egg
 
 # Scan Results
-*.json
 scan_*.json
 exploit_*.json
 report_*.json
